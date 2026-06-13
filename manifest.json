@@ -1,0 +1,16 @@
+{
+  "name": "TIMEBOX 하루 설계 플래너",
+  "short_name": "TIMEBOX",
+  "description": "핵심 목표, 우선순위 TOP 3, 쏟아내기, 타임라인으로 하루를 설계하는 플래너",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#feeef1",
+  "theme_color": "#7c6ee6",
+  "lang": "ko",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
